@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "vadose.quick",
+  "name": "Quick Settings",
+  "version": "0.1.0",
+  "author": "vadose",
+  "description": "Network, Bluetooth, sound, brightness and power in one cluster and one panel.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Quick settings",
+    "description": "Status glyphs and a panel of tiles and sliders",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  },
+  "license": "MIT"
+}
